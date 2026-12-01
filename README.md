@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 76 | 7 | 0 | 2 | 103 |
-| last60d | 2026-10-01 | 1 | 163 | 7 | 1 | 5 | 210 |
-| 90d | 2026-09-01 | 3 | 238 | 8 | 5 | 6 | 328 |
-| last180d | 2026-06-03 | 5 | 346 | 10 | 9 | 10 | 501 |
-| 360d | 2025-12-05 | 10 | 436 | 18 | 25 | 16 | 642 |
-| last720d | 2024-12-10 | 34 | 652 | 26 | 64 | 35 | 1184 |
+| 30d | 2026-11-01 | 1 | 76 | 7 | 0 | 2 | 103 |
+| last60d | 2026-10-02 | 1 | 163 | 7 | 1 | 5 | 210 |
+| 90d | 2026-09-02 | 3 | 233 | 8 | 5 | 6 | 328 |
+| last180d | 2026-06-04 | 5 | 346 | 10 | 9 | 10 | 501 |
+| 360d | 2025-12-06 | 9 | 436 | 18 | 25 | 16 | 642 |
+| last720d | 2024-12-11 | 34 | 650 | 26 | 64 | 35 | 1183 |
 
 ## Release assets
 
@@ -99,4 +99,4 @@ Install metadata for coursier lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:06:17Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T16:42:56Z._
