@@ -24,6 +24,16 @@ Total: **143,971** lines of code across **957** files in the top 5 languages.
 | Batch | 400 | 3 | 81 | 3 |
 | Sh | 377 | 54 | 63 | 6 |
 
+## OpenSSF Scorecard
+
+Overall score: **4.7 / 10**
+
+Lowest-scoring checks:
+
+- **Code-Review** (0/10) — Found 1/22 approved changesets -- score normalized to 0
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+
 ## Source
 
 - **Upstream**: <https://github.com/coursier/coursier>
@@ -38,22 +48,22 @@ Total: **143,971** lines of code across **957** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,144 · **Forks**: 335 · **Open issues**: 1,216 · **Contributors**: 162
+- **Stars**: 2,145 · **Forks**: 335 · **Open issues**: 1,216 · **Contributors**: 162
 
 ## Totals (cumulative)
 
-- **Releases**: 212 · **Merged PRs**: 2296 · **Open PRs**: 43 · **Closed issues**: 832 · **Open issues**: 384 · **Commits**: 5813
+- **Releases**: 212 · **Merged PRs**: 2296 · **Open PRs**: 44 · **Closed issues**: 832 · **Open issues**: 384 · **Commits**: 5813
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 1 | 87 | 7 | 1 | 1 | 91 |
-| last60d | 2026-10-09 | 1 | 183 | 8 | 2 | 3 | 238 |
-| 90d | 2026-09-09 | 3 | 230 | 9 | 6 | 4 | 321 |
-| last180d | 2026-06-11 | 5 | 360 | 11 | 10 | 9 | 486 |
-| 360d | 2025-12-13 | 9 | 457 | 19 | 26 | 15 | 675 |
-| last720d | 2024-12-18 | 32 | 675 | 27 | 64 | 33 | 1213 |
+| 30d | 2026-11-09 | 1 | 81 | 8 | 1 | 1 | 91 |
+| last60d | 2026-10-10 | 1 | 182 | 9 | 2 | 3 | 238 |
+| 90d | 2026-09-10 | 3 | 226 | 10 | 6 | 4 | 321 |
+| last180d | 2026-06-12 | 5 | 338 | 12 | 10 | 9 | 486 |
+| 360d | 2025-12-14 | 9 | 457 | 20 | 26 | 15 | 675 |
+| last720d | 2024-12-19 | 32 | 673 | 28 | 63 | 33 | 1213 |
 
 ## Release assets
 
@@ -89,4 +99,4 @@ Install metadata for coursier lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:35:03Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:30:02Z._
