@@ -24,16 +24,6 @@ Total: **143,971** lines of code across **957** files in the top 5 languages.
 | Batch | 400 | 3 | 81 | 3 |
 | Sh | 377 | 54 | 63 | 6 |
 
-## OpenSSF Scorecard
-
-Overall score: **4.7 / 10**
-
-Lowest-scoring checks:
-
-- **Code-Review** (0/10) — Found 1/22 approved changesets -- score normalized to 0
-- **Packaging** (-1/10) — packaging workflow not detected
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-
 ## Source
 
 - **Upstream**: <https://github.com/coursier/coursier>
@@ -43,7 +33,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.1.27` (2026-11-18)
-- **Last commit**: 2026-12-07
+- **Last commit**: 2026-12-10
 - **Assets in release**: 20
 
 ## Popularity
@@ -52,18 +42,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 212 · **Merged PRs**: 2296 · **Open PRs**: 44 · **Closed issues**: 832 · **Open issues**: 384 · **Commits**: 5813
+- **Releases**: 212 · **Merged PRs**: 2297 · **Open PRs**: 45 · **Closed issues**: 832 · **Open issues**: 384 · **Commits**: 5814
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 1 | 81 | 8 | 1 | 1 | 91 |
-| last60d | 2026-10-10 | 1 | 182 | 9 | 2 | 3 | 238 |
-| 90d | 2026-09-10 | 3 | 226 | 10 | 6 | 4 | 321 |
-| last180d | 2026-06-12 | 5 | 338 | 12 | 10 | 9 | 486 |
-| 360d | 2025-12-14 | 9 | 457 | 20 | 26 | 15 | 675 |
-| last720d | 2024-12-19 | 32 | 673 | 28 | 63 | 33 | 1213 |
+| 30d | 2026-11-10 | 1 | 79 | 9 | 1 | 1 | 92 |
+| last60d | 2026-10-11 | 1 | 182 | 10 | 2 | 3 | 239 |
+| 90d | 2026-09-11 | 3 | 227 | 11 | 6 | 4 | 322 |
+| last180d | 2026-06-13 | 5 | 339 | 13 | 10 | 9 | 487 |
+| 360d | 2025-12-15 | 9 | 458 | 21 | 26 | 15 | 676 |
+| last720d | 2024-12-20 | 32 | 674 | 29 | 63 | 33 | 1213 |
 
 ## Release assets
 
@@ -99,4 +89,4 @@ Install metadata for coursier lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T12:30:02Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T16:31:51Z._

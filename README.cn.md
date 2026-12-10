@@ -24,16 +24,6 @@ x install coursier
 | Batch | 400 | 3 | 81 | 3 |
 | Sh | 377 | 54 | 63 | 6 |
 
-## OpenSSF Scorecard 评分
-
-总评分: **4.7 / 10**
-
-评分最低的几项:
-
-- **Code-Review** (0/10) — Found 1/22 approved changesets -- score normalized to 0
-- **Packaging** (-1/10) — packaging workflow not detected
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-
 ## 源代码
 
 - **上游仓库**: <https://github.com/coursier/coursier>
@@ -43,7 +33,7 @@ x install coursier
 ## 发布
 
 - **最新版本**: `v2.1.27` (2026-11-18)
-- **最近提交**: 2026-12-07
+- **最近提交**: 2026-12-10
 - **Release 含资产**: 20 个
 
 ## 流行度
@@ -52,18 +42,18 @@ x install coursier
 
 ## 累计统计
 
-- **发布数**: 212 · **已合并 PR**: 2296 · **开放 PR**: 44 · **已关闭 issue**: 832 · **开放 issue**: 384 · **提交数**: 5813
+- **发布数**: 212 · **已合并 PR**: 2297 · **开放 PR**: 45 · **已关闭 issue**: 832 · **开放 issue**: 384 · **提交数**: 5814
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 1 | 81 | 8 | 1 | 1 | 91 |
-| last60d | 2026-10-10 | 1 | 182 | 9 | 2 | 3 | 238 |
-| 90d | 2026-09-10 | 3 | 226 | 10 | 6 | 4 | 321 |
-| last180d | 2026-06-12 | 5 | 338 | 12 | 10 | 9 | 486 |
-| 360d | 2025-12-14 | 9 | 457 | 20 | 26 | 15 | 675 |
-| last720d | 2024-12-19 | 32 | 673 | 28 | 63 | 33 | 1213 |
+| 30d | 2026-11-10 | 1 | 79 | 9 | 1 | 1 | 92 |
+| last60d | 2026-10-11 | 1 | 182 | 10 | 2 | 3 | 239 |
+| 90d | 2026-09-11 | 3 | 227 | 11 | 6 | 4 | 322 |
+| last180d | 2026-06-13 | 5 | 339 | 13 | 10 | 9 | 487 |
+| 360d | 2025-12-15 | 9 | 458 | 21 | 26 | 15 | 676 |
+| last720d | 2024-12-20 | 32 | 674 | 29 | 63 | 33 | 1213 |
 
 ## Release 资产
 
@@ -99,4 +89,4 @@ coursier 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261209.yml` · 2026-12-09T12:30:03Z._
+_数据快照: `data/card/261210.yml` · 2026-12-10T16:31:52Z._
