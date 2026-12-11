@@ -38,22 +38,22 @@ Total: **143,971** lines of code across **957** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,145 · **Forks**: 335 · **Open issues**: 1,216 · **Contributors**: 162
+- **Stars**: 2,146 · **Forks**: 335 · **Open issues**: 1,216 · **Contributors**: 162
 
 ## Totals (cumulative)
 
-- **Releases**: 212 · **Merged PRs**: 2297 · **Open PRs**: 45 · **Closed issues**: 832 · **Open issues**: 384 · **Commits**: 5814
+- **Releases**: 212 · **Merged PRs**: 2297 · **Open PRs**: 47 · **Closed issues**: 832 · **Open issues**: 384 · **Commits**: 5814
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 1 | 79 | 9 | 1 | 1 | 92 |
-| last60d | 2026-10-11 | 1 | 182 | 10 | 2 | 3 | 239 |
-| 90d | 2026-09-11 | 3 | 227 | 11 | 6 | 4 | 322 |
-| last180d | 2026-06-13 | 5 | 339 | 13 | 10 | 9 | 487 |
-| 360d | 2025-12-15 | 9 | 458 | 21 | 26 | 15 | 676 |
-| last720d | 2024-12-20 | 32 | 674 | 29 | 63 | 33 | 1213 |
+| 30d | 2026-11-11 | 1 | 76 | 11 | 1 | 1 | 92 |
+| last60d | 2026-10-12 | 1 | 169 | 12 | 2 | 3 | 239 |
+| 90d | 2026-09-12 | 3 | 227 | 13 | 6 | 4 | 322 |
+| last180d | 2026-06-14 | 5 | 336 | 15 | 10 | 9 | 487 |
+| 360d | 2025-12-16 | 9 | 458 | 23 | 26 | 15 | 676 |
+| last720d | 2024-12-21 | 32 | 674 | 31 | 63 | 33 | 1213 |
 
 ## Release assets
 
@@ -89,4 +89,4 @@ Install metadata for coursier lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T16:31:51Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T16:31:58Z._
