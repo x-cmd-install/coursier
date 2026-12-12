@@ -42,18 +42,18 @@ Total: **143,971** lines of code across **957** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 212 · **Merged PRs**: 2297 · **Open PRs**: 47 · **Closed issues**: 832 · **Open issues**: 384 · **Commits**: 5814
+- **Releases**: 212 · **Merged PRs**: 2297 · **Open PRs**: 48 · **Closed issues**: 832 · **Open issues**: 384 · **Commits**: 5814
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 1 | 76 | 11 | 1 | 1 | 92 |
-| last60d | 2026-10-12 | 1 | 169 | 12 | 2 | 3 | 239 |
-| 90d | 2026-09-12 | 3 | 227 | 13 | 6 | 4 | 322 |
-| last180d | 2026-06-14 | 5 | 336 | 15 | 10 | 9 | 487 |
-| 360d | 2025-12-16 | 9 | 458 | 23 | 26 | 15 | 676 |
-| last720d | 2024-12-21 | 32 | 674 | 31 | 63 | 33 | 1213 |
+| 30d | 2026-11-12 | 1 | 72 | 12 | 1 | 1 | 92 |
+| last60d | 2026-10-13 | 1 | 169 | 13 | 2 | 3 | 239 |
+| 90d | 2026-09-13 | 3 | 227 | 14 | 6 | 4 | 322 |
+| last180d | 2026-06-15 | 5 | 335 | 16 | 10 | 9 | 487 |
+| 360d | 2025-12-17 | 9 | 458 | 24 | 25 | 15 | 676 |
+| last720d | 2024-12-22 | 32 | 674 | 32 | 63 | 33 | 1213 |
 
 ## Release assets
 
@@ -89,4 +89,4 @@ Install metadata for coursier lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T16:31:58Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T16:31:37Z._
