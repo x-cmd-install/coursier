@@ -24,6 +24,16 @@ Total: **143,971** lines of code across **957** files in the top 5 languages.
 | Batch | 400 | 3 | 81 | 3 |
 | Sh | 377 | 54 | 63 | 6 |
 
+## OpenSSF Scorecard
+
+Overall score: **4.8 / 10**
+
+Lowest-scoring checks:
+
+- **Code-Review** (1/10) — Found 3/16 approved changesets -- score normalized to 1
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+
 ## Source
 
 - **Upstream**: <https://github.com/coursier/coursier>
@@ -42,18 +52,18 @@ Total: **143,971** lines of code across **957** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 212 · **Merged PRs**: 2297 · **Open PRs**: 49 · **Closed issues**: 832 · **Open issues**: 384 · **Commits**: 5814
+- **Releases**: 212 · **Merged PRs**: 2297 · **Open PRs**: 52 · **Closed issues**: 832 · **Open issues**: 384 · **Commits**: 5814
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 1 | 70 | 13 | 1 | 1 | 56 |
-| last60d | 2026-10-14 | 1 | 168 | 14 | 2 | 3 | 208 |
-| 90d | 2026-09-14 | 3 | 224 | 15 | 6 | 4 | 274 |
-| last180d | 2026-06-16 | 5 | 333 | 16 | 10 | 7 | 483 |
-| 360d | 2025-12-18 | 9 | 458 | 25 | 25 | 15 | 675 |
-| last720d | 2024-12-23 | 32 | 674 | 33 | 63 | 33 | 1213 |
+| 30d | 2026-11-14 | 1 | 70 | 16 | 1 | 1 | 56 |
+| last60d | 2026-10-15 | 1 | 161 | 17 | 2 | 3 | 208 |
+| 90d | 2026-09-15 | 3 | 221 | 18 | 6 | 4 | 274 |
+| last180d | 2026-06-17 | 5 | 333 | 19 | 10 | 7 | 483 |
+| 360d | 2025-12-19 | 9 | 457 | 28 | 25 | 15 | 675 |
+| last720d | 2024-12-24 | 32 | 674 | 36 | 63 | 33 | 1213 |
 
 ## Release assets
 
@@ -89,4 +99,4 @@ Install metadata for coursier lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:27:53Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T15:22:28Z._

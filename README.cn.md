@@ -24,6 +24,16 @@ x install coursier
 | Batch | 400 | 3 | 81 | 3 |
 | Sh | 377 | 54 | 63 | 6 |
 
+## OpenSSF Scorecard 评分
+
+总评分: **4.8 / 10**
+
+评分最低的几项:
+
+- **Code-Review** (1/10) — Found 3/16 approved changesets -- score normalized to 1
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+
 ## 源代码
 
 - **上游仓库**: <https://github.com/coursier/coursier>
@@ -42,18 +52,18 @@ x install coursier
 
 ## 累计统计
 
-- **发布数**: 212 · **已合并 PR**: 2297 · **开放 PR**: 49 · **已关闭 issue**: 832 · **开放 issue**: 384 · **提交数**: 5814
+- **发布数**: 212 · **已合并 PR**: 2297 · **开放 PR**: 52 · **已关闭 issue**: 832 · **开放 issue**: 384 · **提交数**: 5814
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 1 | 70 | 13 | 1 | 1 | 56 |
-| last60d | 2026-10-14 | 1 | 168 | 14 | 2 | 3 | 208 |
-| 90d | 2026-09-14 | 3 | 224 | 15 | 6 | 4 | 274 |
-| last180d | 2026-06-16 | 5 | 333 | 16 | 10 | 7 | 483 |
-| 360d | 2025-12-18 | 9 | 458 | 25 | 25 | 15 | 675 |
-| last720d | 2024-12-23 | 32 | 674 | 33 | 63 | 33 | 1213 |
+| 30d | 2026-11-14 | 1 | 70 | 16 | 1 | 1 | 56 |
+| last60d | 2026-10-15 | 1 | 161 | 17 | 2 | 3 | 208 |
+| 90d | 2026-09-15 | 3 | 221 | 18 | 6 | 4 | 274 |
+| last180d | 2026-06-17 | 5 | 333 | 19 | 10 | 7 | 483 |
+| 360d | 2025-12-19 | 9 | 457 | 28 | 25 | 15 | 675 |
+| last720d | 2024-12-24 | 32 | 674 | 36 | 63 | 33 | 1213 |
 
 ## Release 资产
 
@@ -89,4 +99,4 @@ coursier 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261213.yml` · 2026-12-13T14:27:54Z._
+_数据快照: `data/card/261214.yml` · 2026-12-14T15:22:29Z._
