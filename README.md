@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.1.27` (2026-11-18)
-- **Last commit**: 2026-12-10
+- **Last commit**: 2026-12-14
 - **Assets in release**: 20
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 212 · **Merged PRs**: 2297 · **Open PRs**: 52 · **Closed issues**: 832 · **Open issues**: 384 · **Commits**: 5814
+- **Releases**: 212 · **Merged PRs**: 2302 · **Open PRs**: 51 · **Closed issues**: 832 · **Open issues**: 384 · **Commits**: 5819
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 1 | 70 | 16 | 1 | 1 | 56 |
-| last60d | 2026-10-15 | 1 | 161 | 17 | 2 | 3 | 208 |
-| 90d | 2026-09-15 | 3 | 221 | 18 | 6 | 4 | 274 |
-| last180d | 2026-06-17 | 5 | 333 | 19 | 10 | 7 | 483 |
-| 360d | 2025-12-19 | 9 | 457 | 28 | 25 | 15 | 675 |
-| last720d | 2024-12-24 | 32 | 674 | 36 | 63 | 33 | 1213 |
+| 30d | 2026-11-15 | 1 | 70 | 15 | 1 | 1 | 61 |
+| last60d | 2026-10-16 | 1 | 162 | 16 | 2 | 3 | 213 |
+| 90d | 2026-09-16 | 3 | 226 | 17 | 6 | 4 | 279 |
+| last180d | 2026-06-18 | 5 | 337 | 18 | 10 | 7 | 488 |
+| 360d | 2025-12-20 | 8 | 462 | 27 | 25 | 15 | 680 |
+| last720d | 2024-12-25 | 32 | 679 | 35 | 63 | 33 | 1218 |
 
 ## Release assets
 
@@ -99,4 +99,4 @@ Install metadata for coursier lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T15:22:28Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T21:10:57Z._
