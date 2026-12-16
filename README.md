@@ -14,11 +14,11 @@ x install coursier
 
 ## Code insight
 
-Total: **143,971** lines of code across **957** files in the top 5 languages.
+Total: **144,582** lines of code across **961** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Scala | 91,170 | 5,447 | 13,498 | 762 |
+| Scala | 91,781 | 5,448 | 13,560 | 766 |
 | Json | 42,767 | 0 | 0 | 74 |
 | Java | 8,693 | 1,359 | 1,849 | 112 |
 | Batch | 400 | 3 | 81 | 3 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.1.27` (2026-11-18)
-- **Last commit**: 2026-12-14
+- **Last commit**: 2026-12-16
 - **Assets in release**: 20
 
 ## Popularity
 
-- **Stars**: 2,146 · **Forks**: 335 · **Open issues**: 1,216 · **Contributors**: 162
+- **Stars**: 2,146 · **Forks**: 335 · **Open issues**: 1,216 · **Contributors**: 163
 
 ## Totals (cumulative)
 
-- **Releases**: 212 · **Merged PRs**: 2302 · **Open PRs**: 51 · **Closed issues**: 832 · **Open issues**: 384 · **Commits**: 5819
+- **Releases**: 212 · **Merged PRs**: 2303 · **Open PRs**: 54 · **Closed issues**: 832 · **Open issues**: 384 · **Commits**: 5820
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 1 | 70 | 15 | 1 | 1 | 61 |
-| last60d | 2026-10-16 | 1 | 162 | 16 | 2 | 3 | 213 |
-| 90d | 2026-09-16 | 3 | 226 | 17 | 6 | 4 | 279 |
-| last180d | 2026-06-18 | 5 | 337 | 18 | 10 | 7 | 488 |
-| 360d | 2025-12-20 | 8 | 462 | 27 | 25 | 15 | 680 |
-| last720d | 2024-12-25 | 32 | 679 | 35 | 63 | 33 | 1218 |
+| 30d | 2026-11-16 | 1 | 65 | 18 | 1 | 1 | 62 |
+| last60d | 2026-10-17 | 1 | 163 | 19 | 2 | 3 | 214 |
+| 90d | 2026-09-17 | 2 | 220 | 20 | 5 | 4 | 280 |
+| last180d | 2026-06-19 | 5 | 337 | 21 | 10 | 6 | 489 |
+| 360d | 2025-12-21 | 8 | 463 | 30 | 25 | 15 | 681 |
+| last720d | 2024-12-26 | 32 | 678 | 37 | 63 | 33 | 1219 |
 
 ## Release assets
 
@@ -99,4 +99,4 @@ Install metadata for coursier lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T21:10:57Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T15:40:53Z._
