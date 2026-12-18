@@ -14,13 +14,13 @@ x install coursier
 
 ## Code insight
 
-Total: **144,582** lines of code across **961** files in the top 5 languages.
+Total: **146,209** lines of code across **963** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Scala | 91,781 | 5,448 | 13,560 | 766 |
+| Scala | 93,384 | 5,529 | 13,660 | 768 |
 | Json | 42,767 | 0 | 0 | 74 |
-| Java | 8,693 | 1,359 | 1,849 | 112 |
+| Java | 8,717 | 1,359 | 1,850 | 112 |
 | Batch | 400 | 3 | 81 | 3 |
 | Sh | 377 | 54 | 63 | 6 |
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.1.27` (2026-11-18)
-- **Last commit**: 2026-12-16
+- **Last commit**: 2026-12-17
 - **Assets in release**: 20
 
 ## Popularity
 
-- **Stars**: 2,146 · **Forks**: 335 · **Open issues**: 1,216 · **Contributors**: 163
+- **Stars**: 2,145 · **Forks**: 336 · **Open issues**: 1,216 · **Contributors**: 163
 
 ## Totals (cumulative)
 
-- **Releases**: 212 · **Merged PRs**: 2303 · **Open PRs**: 55 · **Closed issues**: 832 · **Open issues**: 384 · **Commits**: 5820
+- **Releases**: 212 · **Merged PRs**: 2308 · **Open PRs**: 53 · **Closed issues**: 832 · **Open issues**: 384 · **Commits**: 5836
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 1 | 59 | 18 | 1 | 0 | 62 |
-| last60d | 2026-10-18 | 1 | 159 | 20 | 2 | 2 | 214 |
-| 90d | 2026-09-18 | 2 | 218 | 20 | 4 | 4 | 280 |
-| last180d | 2026-06-20 | 4 | 337 | 22 | 10 | 6 | 489 |
-| 360d | 2025-12-22 | 8 | 463 | 31 | 25 | 15 | 681 |
-| last720d | 2024-12-27 | 32 | 677 | 38 | 62 | 33 | 1208 |
+| 30d | 2026-11-18 | 1 | 58 | 16 | 1 | 0 | 77 |
+| last60d | 2026-10-19 | 1 | 164 | 18 | 2 | 2 | 229 |
+| 90d | 2026-09-19 | 2 | 222 | 18 | 4 | 4 | 295 |
+| last180d | 2026-06-21 | 4 | 342 | 20 | 10 | 6 | 504 |
+| 360d | 2025-12-23 | 8 | 468 | 29 | 25 | 15 | 696 |
+| last720d | 2024-12-28 | 31 | 682 | 36 | 62 | 33 | 1223 |
 
 ## Release assets
 
@@ -99,4 +99,4 @@ Install metadata for coursier lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T10:02:34Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:49:41Z._
