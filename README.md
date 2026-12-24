@@ -14,11 +14,11 @@ x install coursier
 
 ## Code insight
 
-Total: **146,514** lines of code across **966** files in the top 5 languages.
+Total: **146,620** lines of code across **967** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Scala | 93,703 | 5,568 | 13,707 | 771 |
+| Scala | 93,809 | 5,572 | 13,713 | 772 |
 | Json | 42,753 | 0 | 0 | 74 |
 | Java | 8,717 | 1,359 | 1,850 | 112 |
 | Batch | 400 | 3 | 81 | 3 |
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,145 · **Forks**: 336 · **Open issues**: 1,216 · **Contributors**: 164
+- **Stars**: 2,145 · **Forks**: 335 · **Open issues**: 1,216 · **Contributors**: 164
 
 ## Totals (cumulative)
 
-- **Releases**: 212 · **Merged PRs**: 2320 · **Open PRs**: 43 · **Closed issues**: 833 · **Open issues**: 383 · **Commits**: 5851
+- **Releases**: 212 · **Merged PRs**: 2321 · **Open PRs**: 43 · **Closed issues**: 833 · **Open issues**: 383 · **Commits**: 5854
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 57 | 6 | 1 | 0 | 76 |
-| last60d | 2026-10-24 | 1 | 144 | 8 | 2 | 2 | 208 |
-| 90d | 2026-09-24 | 2 | 225 | 8 | 3 | 4 | 300 |
-| last180d | 2026-06-26 | 4 | 349 | 10 | 10 | 6 | 505 |
-| 360d | 2025-12-28 | 8 | 480 | 19 | 25 | 15 | 710 |
-| last720d | 2025-01-02 | 31 | 685 | 26 | 62 | 33 | 1231 |
+| 30d | 2026-11-24 | 0 | 55 | 6 | 1 | 0 | 78 |
+| last60d | 2026-10-25 | 1 | 145 | 8 | 2 | 2 | 210 |
+| 90d | 2026-09-25 | 2 | 225 | 8 | 3 | 4 | 302 |
+| last180d | 2026-06-27 | 4 | 350 | 10 | 10 | 6 | 507 |
+| 360d | 2025-12-29 | 8 | 481 | 19 | 25 | 15 | 712 |
+| last720d | 2025-01-03 | 31 | 686 | 26 | 62 | 33 | 1227 |
 
 ## Release assets
 
@@ -99,4 +99,4 @@ Install metadata for coursier lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:32:24Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:55:55Z._
