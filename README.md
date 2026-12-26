@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 212 · **Merged PRs**: 2321 · **Open PRs**: 43 · **Closed issues**: 833 · **Open issues**: 383 · **Commits**: 5854
+- **Releases**: 212 · **Merged PRs**: 2321 · **Open PRs**: 44 · **Closed issues**: 833 · **Open issues**: 383 · **Commits**: 5854
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 55 | 6 | 1 | 0 | 78 |
-| last60d | 2026-10-25 | 1 | 145 | 8 | 2 | 2 | 210 |
-| 90d | 2026-09-25 | 2 | 225 | 8 | 3 | 4 | 302 |
-| last180d | 2026-06-27 | 4 | 350 | 10 | 10 | 6 | 507 |
-| 360d | 2025-12-29 | 8 | 481 | 19 | 25 | 15 | 712 |
-| last720d | 2025-01-03 | 31 | 686 | 26 | 62 | 33 | 1227 |
+| 30d | 2026-11-26 | 0 | 50 | 6 | 1 | 0 | 78 |
+| last60d | 2026-10-27 | 1 | 141 | 9 | 2 | 2 | 210 |
+| 90d | 2026-09-27 | 2 | 225 | 9 | 3 | 4 | 302 |
+| last180d | 2026-06-29 | 4 | 350 | 11 | 9 | 6 | 507 |
+| 360d | 2025-12-31 | 8 | 481 | 20 | 25 | 15 | 712 |
+| last720d | 2025-01-05 | 31 | 686 | 27 | 61 | 33 | 1227 |
 
 ## Release assets
 
@@ -99,4 +99,4 @@ Install metadata for coursier lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:55:55Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:28:53Z._
