@@ -26,11 +26,11 @@ Total: **146,620** lines of code across **967** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **4.9 / 10**
+Overall score: **4.7 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (3/10) — Found 5/15 approved changesets -- score normalized to 3
+- **Code-Review** (1/10) — Found 3/16 approved changesets -- score normalized to 1
 - **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 46 | 6 | 0 | 0 | 78 |
-| last60d | 2026-10-28 | 1 | 134 | 9 | 2 | 2 | 210 |
-| 90d | 2026-09-28 | 2 | 225 | 9 | 2 | 4 | 302 |
-| last180d | 2026-06-30 | 4 | 349 | 11 | 9 | 6 | 507 |
-| 360d | 2026-01-01 | 8 | 480 | 20 | 25 | 15 | 712 |
-| last720d | 2025-01-06 | 31 | 685 | 27 | 61 | 33 | 1227 |
+| 30d | 2026-11-28 | 0 | 46 | 6 | 0 | 0 | 67 |
+| last60d | 2026-10-29 | 1 | 127 | 9 | 2 | 2 | 181 |
+| 90d | 2026-09-29 | 2 | 222 | 9 | 2 | 4 | 286 |
+| last180d | 2026-07-01 | 4 | 349 | 11 | 9 | 6 | 505 |
+| 360d | 2026-01-02 | 8 | 478 | 20 | 25 | 15 | 698 |
+| last720d | 2025-01-07 | 31 | 677 | 27 | 60 | 33 | 1227 |
 
 ## Release assets
 
@@ -99,4 +99,4 @@ Install metadata for coursier lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:19:58Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:14:43Z._
