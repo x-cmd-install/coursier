@@ -14,11 +14,11 @@ x install coursier
 
 ## Code insight
 
-Total: **150,217** lines of code across **1012** files in the top 5 languages.
+Total: **150,225** lines of code across **1012** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Scala | 97,406 | 6,022 | 14,288 | 817 |
+| Scala | 97,414 | 6,037 | 14,289 | 817 |
 | Json | 42,753 | 0 | 0 | 74 |
 | Java | 8,717 | 1,359 | 1,850 | 112 |
 | Batch | 400 | 3 | 81 | 3 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.1.27` (2026-11-18)
-- **Last commit**: 2026-12-28
+- **Last commit**: 2026-12-30
 - **Assets in release**: 20
 
 ## Popularity
 
-- **Stars**: 2,146 · **Forks**: 335 · **Open issues**: 1,216 · **Contributors**: 164
+- **Stars**: 2,146 · **Forks**: 334 · **Open issues**: 1,216 · **Contributors**: 164
 
 ## Totals (cumulative)
 
-- **Releases**: 212 · **Merged PRs**: 2324 · **Open PRs**: 43 · **Closed issues**: 833 · **Open issues**: 383 · **Commits**: 5870
+- **Releases**: 212 · **Merged PRs**: 2328 · **Open PRs**: 44 · **Closed issues**: 833 · **Open issues**: 383 · **Commits**: 5876
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 48 | 6 | 0 | 0 | 73 |
-| last60d | 2026-10-30 | 1 | 129 | 8 | 1 | 1 | 195 |
-| 90d | 2026-09-30 | 2 | 216 | 8 | 2 | 4 | 300 |
-| last180d | 2026-07-02 | 4 | 351 | 10 | 9 | 6 | 519 |
-| 360d | 2026-01-03 | 8 | 481 | 19 | 25 | 15 | 712 |
-| last720d | 2025-01-08 | 31 | 680 | 26 | 59 | 32 | 1233 |
+| 30d | 2026-11-30 | 0 | 52 | 7 | 0 | 0 | 78 |
+| last60d | 2026-10-31 | 1 | 133 | 9 | 1 | 1 | 200 |
+| 90d | 2026-10-01 | 1 | 220 | 9 | 2 | 4 | 305 |
+| last180d | 2026-07-03 | 4 | 355 | 11 | 9 | 6 | 524 |
+| 360d | 2026-01-04 | 8 | 485 | 20 | 25 | 15 | 717 |
+| last720d | 2025-01-09 | 31 | 681 | 27 | 59 | 32 | 1239 |
 
 ## Release assets
 
@@ -99,4 +99,4 @@ Install metadata for coursier lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:39:06Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:06:46Z._
