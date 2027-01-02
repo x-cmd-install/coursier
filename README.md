@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,146 · **Forks**: 334 · **Open issues**: 1,216 · **Contributors**: 164
+- **Stars**: 2,145 · **Forks**: 333 · **Open issues**: 1,216 · **Contributors**: 164
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 49 | 9 | 0 | 0 | 78 |
-| last60d | 2026-11-02 | 1 | 132 | 11 | 1 | 1 | 200 |
-| 90d | 2026-10-03 | 1 | 219 | 11 | 2 | 4 | 305 |
-| last180d | 2026-07-05 | 4 | 355 | 13 | 9 | 6 | 524 |
-| 360d | 2026-01-06 | 7 | 485 | 22 | 24 | 15 | 717 |
-| last720d | 2025-01-11 | 30 | 679 | 29 | 59 | 31 | 1222 |
+| 30d | 2026-12-03 | 0 | 42 | 9 | 0 | 0 | 78 |
+| last60d | 2026-11-03 | 1 | 127 | 11 | 1 | 1 | 200 |
+| 90d | 2026-10-04 | 1 | 219 | 11 | 2 | 3 | 305 |
+| last180d | 2026-07-06 | 4 | 355 | 13 | 9 | 6 | 524 |
+| 360d | 2026-01-07 | 7 | 484 | 22 | 24 | 15 | 717 |
+| last720d | 2025-01-12 | 30 | 678 | 29 | 59 | 31 | 1222 |
 
 ## Release assets
 
@@ -99,4 +99,4 @@ Install metadata for coursier lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:29:58Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T06:57:11Z._
